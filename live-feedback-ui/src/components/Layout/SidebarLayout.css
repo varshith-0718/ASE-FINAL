@@ -1,0 +1,55 @@
+.lf-root {
+  display: flex;
+  height: 100vh;
+  background: #050711;
+  color: #f5f7ff;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif;
+}
+
+.lf-sidebar {
+  width: 240px;
+  padding: 24px 20px;
+  background: #0a0d18;
+  border-right: 1px solid rgba(255, 255, 255, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.lf-logo {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.lf-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.lf-nav-item {
+  border: none;
+  border-radius: 10px;
+  padding: 10px 12px;
+  text-align: left;
+  font-size: 14px;
+  background: transparent;
+  color: #c3c7ff;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.lf-nav-item:hover {
+  background: rgba(120, 141, 255, 0.1);
+}
+
+.lf-nav-item--active {
+  background: linear-gradient(135deg, #4c6fff, #7b5cff);
+  color: #fff;
+}
+
+.lf-main {
+  flex: 1;
+  padding: 32px 40px;
+  overflow-y: auto;
+}

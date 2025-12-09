@@ -1,0 +1,89 @@
+.lf-form-card {
+  max-width: 640px;
+  background: #0b0f1f;
+  border-radius: 18px;
+  padding: 24px 24px 28px;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.lf-form-title {
+  margin: 0 0 4px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.lf-form-subtitle {
+  margin: 0 0 20px;
+  font-size: 13px;
+  color: #9095c7;
+}
+
+.lf-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.lf-label {
+  font-size: 13px;
+  color: #c3c7ff;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.lf-textarea {
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: #050711;
+  color: #f5f7ff;
+  padding: 10px 12px;
+  font-size: 14px;
+  resize: vertical;
+}
+
+.lf-select {
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: #050711;
+  color: #f5f7ff;
+  padding: 8px 10px;
+  font-size: 14px;
+}
+
+.lf-submit-btn {
+  margin-top: 4px;
+  align-self: flex-start;
+  border-radius: 999px;
+  border: none;
+  padding: 8px 18px;
+  background: linear-gradient(135deg, #4c6fff, #7b5cff);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 0.15s ease, transform 0.12s ease;
+}
+
+.lf-submit-btn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.lf-submit-btn:not(:disabled):hover {
+  transform: translateY(-1px);
+}
+
+.lf-status {
+  margin-top: 8px;
+  font-size: 12px;
+}
+
+.lf-status--ok {
+  color: #4ade80;
+}
+
+.lf-status--err {
+  color: #fb7185;
+}
